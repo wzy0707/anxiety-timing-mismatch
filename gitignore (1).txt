@@ -1,0 +1,25 @@
+# Patient-level data (PhysioNet Credentialed Health Data Use Agreement) — never commit
+data/*.csv
+data/*.rds
+data/*.tsv
+data/*.dta
+
+# Generated analysis outputs (keep the folder, ignore its contents)
+output/*
+!output/.gitkeep
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Rdata
+*.Rproj.*.user
+renv/library/
+renv/staging/
+renv/lock/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
