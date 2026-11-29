@@ -1,0 +1,2 @@
+# This file keeps the output/ directory in Git.
+# Generated results (e.g. sim_results_grid.csv, cohort_clean.rds) are git-ignored.
