@@ -116,7 +116,7 @@ The data collection was approved by the Institutional Review Boards of BIDMC and
 
 If you use this code, please cite the manuscript and the underlying dataset:
 
-> [Author list]. *Bias from Diagnostic Timing Mismatch in Critical-Care Oncology Research: A Methodological Dissection ... Using Time-Varying Cox Regression.* [Journal, year, DOI to be added.]
+> Zhengyi Wang, Ji Pan, Jin Wang, Dongping Yu. *Bias from Diagnostic Timing Mismatch in Critical-Care Oncology Research: A Methodological Dissection Using Time-Varying Cox Regression.* Journal, year, and DOI to be added upon publication.
 
 > Johnson AEW, Bulgarelli L, Shen L, et al. MIMIC-IV, a freely accessible electronic health record dataset. *Scientific Data*. 2023;10(1):1. https://doi.org/10.1038/s41597-022-01899-x
 
@@ -126,4 +126,5 @@ Code in this repository is released under the **MIT License** (see [LICENSE](LIC
 
 ## 10. Contact
 
-[Author name / email / ORCID to be added.]
+Zhengyi Wang — wyshxjwzy717297@163.com. Co-corresponding authors: Jin Wang (jingzhejingtong@163.com) and Dongping Yu (yudongping2003@163.com). ORCID identifiers to be added if available.
+#（注：内容由AI生成）
